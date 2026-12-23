@@ -1,5 +1,7 @@
 # DineSafe Atlas
 
+[![Tests](https://github.com/Krishnabasyal23/dinesafe-atlas/actions/workflows/test.yml/badge.svg)](https://github.com/Krishnabasyal23/dinesafe-atlas/actions/workflows/test.yml)
+
 Which kinds of problems separate a conditional pass from a pass in Toronto restaurant inspections? This project answers that one question from the City of Toronto's public DineSafe data.
 
 ![Share of inspections citing each category, pass vs conditional pass](reports/category_by_outcome.png)
@@ -51,3 +53,7 @@ A fresh download will include newer inspections, so the numbers will move a litt
 - Higher-risk premises are inspected more often, so they are over-represented among inspections.
 - The yearly rise in conditional passes could come from changes in inspection practice as easily as from restaurants getting worse; this data can't tell them apart.
 - The HPPA category (8 citations in three years) is left off the chart because there is too little of it to say anything.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). It does not cover the City of Toronto data, which is not redistributed here.
